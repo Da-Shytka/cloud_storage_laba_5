@@ -1,0 +1,17 @@
+# Скачанные провайдеры
+.terraform/
+
+# Локальное состояние Terraform
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Локальные переменные и сохранённые планы
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+
+# Логи ошибок
+crash.log
+crash.*.log
